@@ -46,6 +46,7 @@ class Header extends PureComponent {
   };
   logout = () => {
     delete localStorage.sessid;
+    delete localStorage.password;
     this.setState({ loggedIn: false });
   };
   render() {
